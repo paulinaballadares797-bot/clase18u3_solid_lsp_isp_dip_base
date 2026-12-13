@@ -3,7 +3,7 @@ public class NotificadorSms implements CanalNotificacion, EnviadorSms {
 
     @Override
     public String enviarSms(String numero, String texto) {
-        return "PENDIENTE_ISP";
+        return "[SMS -> " + numero + "] " + texto;
     }
 
     @Override
