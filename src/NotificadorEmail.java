@@ -3,7 +3,7 @@ public class NotificadorEmail implements CanalNotificacion, EnviadorCorreo {
 
     @Override
     public String enviarCorreo(String asunto, String cuerpo) {
-        return "PENDIENTE_ISP";
+        return "[Email] Pedido: " + cuerpo;
     }
 
     @Override
