@@ -4,11 +4,11 @@ public class EnvioRetiroTienda implements MetodoEnvio {
     // y retornar "Retiro en tienda" en getNombre() para poder sustituir a MetodoEnvio limpiamente.
     @Override
     public double calcularTarifa(double pesoKg) {
-        return -1.0;
+        return 0.00;
     }
 
     @Override
     public String getNombre() {
-        return "PENDIENTE_LSP";
+        return "Retiro en tienda";
     }
 }
